@@ -4,7 +4,7 @@
 
 * First we require EventEmitter: `const EventEmitter = require('events').EventEmitter;`
  
-* Next, we'll create a new object from the class to use it:  `const catsOnlyWantFood = new EventEmitter;
+* Next, we'll create a new object from the class to use it:  `const catsOnlyWantFood = new EventEmitter;`
 
 * `.on` method sets the listener:  `function feedCat(noms) { 
 alertCat(`Your ${noms} are ready, your majesty.`);
