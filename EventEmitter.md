@@ -7,7 +7,7 @@
 * Next, we'll create a new object from the class to use it:  `const catsOnlyWantFood = new EventEmitter;`
 
 * `.on` method sets the listener:  `function feedCat(noms) { 
-alertCat(`Your ${noms} are ready, your majesty.`);
+alertCat('Your ${noms} are ready, your majesty.');
 }`  
 `catsOnlyWantFood.on('feedCat', feedCat);`
 
