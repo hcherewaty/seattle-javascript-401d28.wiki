@@ -22,7 +22,7 @@ Some lesser known verbs:
 * 4xx:  Client error.
 * 5xx:  Server error.
 
-**Request / Response Format  **
+**Request / Response Format**
 
 Request:   URL + verb
 Response:  Status code + message body
